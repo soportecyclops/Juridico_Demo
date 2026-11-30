@@ -1,34 +1,18 @@
-# Marchetti & Asociados — estudio jurídico
+# Marchetti & Asociados — demo de estudio jurídico
 
-Demo de rubro **estudio jurídico** para el catálogo de Soporte Cyclops.
-El negocio es ficticio: el nombre, la dirección y el teléfono no corresponden
-a ningún comercio real.
+Demo de [Soporte Cyclops](https://www.soportecyclops.com.ar). Estudio ficticio. Vite + three.js + GSAP (ScrollTrigger, SplitText, DrawSVG) + Lenis.
 
-Publicada en https://www.soportecyclops.com.ar/demos/
+- **Balanza de bronce 3D** procedural: el fiel se inclina con el scroll, el platillo se llena de documentos y el relato termina en equilibrio.
+- **Orientá tu caso**: materia + urgencia + documentación disponible → balanza, qué falta reunir y abogado sugerido.
+- **Reserva en cinco pasos** con elección de abogado y disponibilidad de ejemplo.
+- Mapa de Google, degradación sin JS / sin WebGL / con movimiento reducido.
 
-## Decisiones de diseño
+## Uso
 
-- **Paleta:** verde inglés, dorado apagado y marfil
-- **Tipografía:** Libre Baskerville + Source Sans 3
-- **Radio:** 2px
-- **Sin fotografías:** la página está resuelta con tipografía, color y
-  composición. Cuando haya fotos del cliente, los lugares naturales son el
-  hero y la sección de contenido principal.
+```
+npm install
+npm run dev
+npm run build
+```
 
-Cada demo del catálogo tiene paleta, tipografía, radio y ritmo de espaciado
-propios. No comparten andamio: el argumento de venta es que ninguna se
-parece a la otra, así que el código tampoco.
-
-## Estructura
-
-- `index.html` — una sola página
-- `style.css` — tokens propios en `:root`, sin dependencias
-- `main.js` — menú móvil y validación del formulario con el error al lado
-  del campo, estado "enviando" y mensaje de éxito
-- `favicon.svg`
-
-## Accesibilidad
-
-Enlace para saltar al contenido, un solo `h1`, `:focus-visible` en todo lo
-enfocable, `:disabled` en los botones, área táctil de 44px,
-`prefers-reduced-motion` y cero desborde horizontal a 390px.
+La disponibilidad es de ejemplo; en una web real se conecta con la agenda del estudio. La web no da asesoramiento legal: orienta para la primera reunión.
